@@ -1,4 +1,4 @@
-import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar } from '@ionic/react';
+import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar, IonCard, IonCardContent, IonCardHeader, IonCardSubtitle, IonCardTitle, IonDatetime } from '@ionic/react';
 
 import ExploreContainer from '../components/ExploreContainer';
 import './Tab1.css';
@@ -18,6 +18,15 @@ const Tab1: React.FC = () => {
           </IonToolbar>
         </IonHeader>
         <ExploreContainer name="Tab 1 page" />
+        <IonCard>
+      <IonCardHeader>
+        <IonCardTitle>Título do cartão</IonCardTitle>
+        <IonCardSubtitle>Subtítulo do cartão</IonCardSubtitle>
+      </IonCardHeader>
+
+      <IonCardContent>Pequena descrição do cartão</IonCardContent>
+    </IonCard>
+     <IonDatetime></IonDatetime>
       </IonContent>
     </IonPage>
   );
